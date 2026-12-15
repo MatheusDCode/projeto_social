@@ -33,3 +33,22 @@ main{
     height: 472px;
     
 }
+#redes{
+    text-align: right;
+}
+
+
+#redes > a > img{
+    width: 50px;
+    border-radius: 50%;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.400);
+    margin: 10px;
+    box-sizing: border-box;
+}
+
+#redes img:hover{
+    transform: translate(-3px, -3px);
+    border: 2px solid rgba(255, 255, 255, 0.815);
+    box-shadow: 3px 3px 7px rgba(0, 0, 0, 0.353);
+    transition: transform 0.4s, border 0.5s;
+}
