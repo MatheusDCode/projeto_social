@@ -17,7 +17,6 @@ main{
     height: 627px;
     width: 311px;
     position: absolute;
-    background-color: black;
     background-image: url(../image/frame-iphone.png);
     background-repeat: no-repeat;
     top: 50%;

@@ -1,0 +1,35 @@
+
+*{
+    margin: 0;
+    padding: 0;
+}
+::-webkit-scrollbar{
+    width: 0;
+    height: 0;
+}
+img{
+    width: 100vw;
+}
+body{
+    background-color: #0D1017;
+}
+.botao{
+    display: block;
+    color: white;
+    text-decoration: none;
+    font-weight: bolder;
+    text-align: center;
+    padding: 30px;
+}
+#git{
+    background-color: #133175;
+}
+#git:hover{
+    background-color: #0a193d;
+}
+#insta{
+    background-color: #E40E7D;
+}
+#insta:hover{
+    background-color: #990954;
+}
